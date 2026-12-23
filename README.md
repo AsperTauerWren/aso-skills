@@ -250,3 +250,10 @@ PRs welcome — fix an inaccuracy, improve a framework, or add a new skill. See 
 ## License
 
 MIT
+
+
+## 📖 Notes
+Content is for learning reference only.
+Information may become outdated.
+## 💬 Correction
+If you find mistakes, submit PR to fix.
